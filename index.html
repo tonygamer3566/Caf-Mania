@@ -1,57 +1,141 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Café Mania</title>
     <link rel="icon" href="/icons/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css/style.css">
 </head>
+
 <body>
-    <h1>Café Mania</h1>
-    <h3>feito para você</h3>
-    <p>Café de qualidade para restaurar as energias.</p>
-    <br>
-    <br>
-    <hr>
-
-    <h2>Nosso cardápio</h2>
-    <h3>Cafés</h3>
-    <ul>
-        <img src="imagem/cafe.png" alt="café" width="200">
-        <li>C Puro (café expresso) - R$ 6,00</li>
-        <img src="imagem/cap.png" alt="cappuccino" width="200">
-        <li>Cappuccino.Py - R$ 12,00</li>
-        <img src="imagem/express.png" alt="café expresso" width="200">
-        <li>Java Classico - R$ 14,00</li>
-        <img src="imagem/latte.png" alt="latte" width="200">
-        <li>Macchiato Cloud - R$ 10,00</li>
-    </ul>
-    <h3>Salgados <img src="imagem/isal.png" alt="pastel" width="40"></h3>
-    <ul>
-        <img src="imagem/pastel.png" alt="pastel" width="200">
-        <li>Pastel de Carne - R$ 5,00</li>
-
-         <img src="imagem/cross.png" alt="croissant" width="200">
-        <li>Croissant - R$ 10,00</li>
-        
-       <img src="imagem/torta.png" alt="torta salgada" width="200">
-        <li>Torta Salgada - R$ 9,00</li>
-    </ul>    
-        <h3>Sobremesas <img src="imagem/isobre.png" alt="café" width="40"></h3>
-    <ul>
-        <img src="imagem/bolo.png" alt="bolo" width="200">
-        <li>Bolo - R$ 9,00</li>
-         <img src="imagem/brigadeiro.png" alt="brigadeiro" width="200">
-        <li>Brigadeiro - R$ 3,00</li>
-       <img src="imagem/tortad.png" alt="torta doce" width="200">
-        <li>Torta Doce - R$ 9,00</li>
-    </ul>
+    <nav>
+        <a href="#Cardapio">Cardápio</a>
+        <a href="#Sobremesas">Sobremesas</a>
+        <a href="#Salgados">Salgados</a>
+        <a href="#Promocao">Promoção do Dia</a>
+    </nav>
+    <header>
+        <h1>Café Mania</h1>
+        <h3>Feito para você</h3>
+        <p>Café de qualidade para restaurar as energias.</p>
+    </header>
     <br>
     <hr>
-    <h2>Sobre nós</h2>
-    <p>Somos uma cafeteria apaixonada por tecnologia. Criamos o ambiente ideal para você codar, trabalhar ou apenas relaxar com um café de qualidade e Wi-Fi de alta velocidade.</p>
+    <section class="cardapio" id="Cardapio">
+        <h2>Cafés</h2>
+        <ul>
+            <li>
+                <article>
+                    <img src="imagem/cafe.png" alt="Café" width="200">
+                    <p>Descrição: C Puro (café expresso)</p>
+                    <p>Preço: R$ 6,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/cap.png" alt="Cappuccino" width="200">
+                    <p>Descrição: Cappuccino.Py</p>
+                    <p>Preço: R$ 12,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/express.png" alt="Café expresso" width="200">
+                    <p>Descrição: Java Classico</p>
+                    <p>Preço: R$ 14,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/latte.png" alt="Latte" width="200">
+                    <p>Descrição: Macchiato Cloud</p>
+                    <p>Preço: R$ 10,00</p>
+                </article>
+            </li>
+        </ul>
+    </section>
+    <section class="salgados" id="Salgados">
+        <h2>
+            Salgados
+            <img src="imagem/isal.png" alt="Pastel" width="40">
+        </h2>
+        <ul>
+            <li>
+                <article>
+                    <img src="imagem/pastel.png" alt="Pastel" width="200">
+                    <p>Descrição: Pastel de Carne</p>
+                    <p>Preço: R$ 5,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/cross.png" alt="Croissant" width="200">
+                    <p>Descrição: Croissant</p>
+                    <p>Preço: R$ 10,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/torta.png" alt="Torta salgada" width="200">
+                    <p>Descrição: Torta Salgada</p>
+                    <p>Preço: R$ 9,00</p>
+                </article>
+            </li>
+        </ul>
+    </section>
+    <section class="sobremesas" id="Sobremesas">
+        <h2>
+            Sobremesas
+            <img src="imagem/isobre.png" alt="Sobremesa" width="40">
+        </h2>
+        <ul>
+            <li>
+                <article>
+                    <img src="imagem/bolo.png" alt="Bolo" width="200">
+                    <p>Descrição: Bolo</p>
+                    <p>Preço: R$ 9,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/brigadeiro.png" alt="Brigadeiro" width="200">
+                    <p>Descrição: Brigadeiro</p>
+                    <p>Preço: R$ 3,00</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="imagem/tortad.png" alt="Torta doce" width="200">
+                    <p>Descrição: Torta Doce</p>
+                    <p>Preço: R$ 9,00</p>
+                </article>
+            </li>
+        </ul>
+    </section>
+    <section class="promocao_do_dia" id="Promocao">
+        <h2>Promoção do dia:</h2>
+
+        <p>Cappuccino.Py + Croissant - R$ 20,00</p>
+        <p>Torta Salgada + Café Expresso - R$ 18,00</p>
+        <p>Brigadeiro + Café Expresso - R$ 8,00</p>
+    </section>
     <br>
-    <h2>Horário de funcionamento</h2>
-    <p>Segunda à Sabado, das 6h às 20h</p>
+    <hr>
+    <footer>
+        <h2>Sobre nós</h2>
+        <p>
+            Somos uma cafeteria apaixonada por tecnologia.
+            Criamos o ambiente ideal para você codar, trabalhar
+            ou apenas relaxar com um café de qualidade e Wi-Fi
+            de alta velocidade.
+        </p>
+        <br>
+        <h2>Horário de funcionamento</h2>
+        <p>Segunda à Sábado, das 6h às 20h</p>
+    </footer>
+
 </body>
 </html>
