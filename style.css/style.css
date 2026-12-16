@@ -19,6 +19,8 @@
     padding: 20px;
     border-radius: 10px;
     margin-bottom: 20px;
+
+    
 }
 .promocao_do_dia {
     background-color: #a15e5e;
@@ -32,9 +34,53 @@
     border-radius: 10px;
     margin-bottom: 20px;
 }
-.body {
-    background-color: #a15e5e;
+body {
+    background-color: #d49f9f;
     padding: 20px;
     border-radius: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
+    font-family: Arial;
+    font-size: 16px;
+    font-weight: 10;
+
+}
+footer {
+    background-color: #864835;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+head {
+  background-color: #c76952;  
+  display: flex;
+  align-items: center;
+  padding: 10px 100px; 
+  gap: 4px; 
+  flex-wrap: wrap
+}
+.nav {
+  background-color: #c76952;  
+  display: flex;
+  align-items: center;
+  padding: 10px 15px; 
+  gap: 10px; 
+  flex-wrap: wrap
+}
+header {
+    color:rgb(255, 240, 231);
+    font-size: 18px;
+    font-family: Arial;
+}
+p {
+    color:rgb(255, 240, 231);
+    font-size: 18px;
+    font-family: Arial;
+    line-height: 1.5;
+}
+h2 {
+    color:rgb(255, 240, 231);
+    font-size: 30px;
+    font-family: Arial;
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
