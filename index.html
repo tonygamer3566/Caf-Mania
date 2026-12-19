@@ -11,7 +11,7 @@
 </head>
 
 <body>
-   
+
     <header>
         <img src="imagem/logopro.png" alt="LogoPro" width="300">
         <nav class="nav">
@@ -23,95 +23,123 @@
         <h1>Café Mania</h1>
         <h3>Feito para você</h3>
         <p>Café de qualidade para restaurar as energias.</p>
+
+        <!-- Botão de boas-vindas -->
+        <button id="btn-boas-vindas" class="btn-boas-vindas">Seja bem-vindo</button>
+        <p id="mensagem-boas-vindas" class="mensagem-boas-vindas"></p>
     </header>
     <br>
     <hr>
-    
+
     <section class="cardapio" id="Cardapio">
         <h2>Cafés</h2>
                 <article>
                     <div class ="produto"></div>
                       <img src="imagem/cafe.png" alt="Café">
                     <p>Descrição: C Puro (café expresso)</p>
-                    <p>Preço: R$ 6,00</p>             
+                    <p>Preço: R$ 6,00</p>
+                    <button class="btn-detalhes">Ver detalhes</button>
+                    <ul class="detalhes oculto">
+                        <li>Ingredientes: café 100% arábica e água filtrada</li>
+                        <li>Tamanho: 50 ml</li>
+                        <li>Características: intenso, encorpado, com crema dourada</li>
+                    </ul>
                 </article>
-           
+
                 <article>
-                    <div class="produto"></div>  
+                    <div class="produto"></div>
                       <img src="imagem/cap.png" alt="Cappuccino">
                     <p>Descrição: Cappuccino.Py</p>
                     <p>Preço: R$ 12,00</p>
+                    <button class="btn-detalhes">Ver detalhes</button>
+                    <ul class="detalhes oculto">
+                        <li>Ingredientes: espresso, leite vaporizado, espuma de leite e canela</li>
+                        <li>Tamanho: 200 ml</li>
+                        <li>Características: cremoso, suave e levemente adocicado</li>
+                    </ul>
                 </article>
-           
+
                 <article>
                     <div class="produto"></div>
                          <img src="imagem/express.png" alt="Café expresso">
                        <p>Descrição: Java Classico</p>
                        <p>Preço: R$ 14,00</p>
+                       <button class="btn-detalhes">Ver detalhes</button>
+                       <ul class="detalhes oculto">
+                           <li>Ingredientes: café coado na hora e uma pitada de açúcar mascavo</li>
+                           <li>Tamanho: 250 ml</li>
+                           <li>Características: sabor tradicional, aroma marcante e equilibrado</li>
+                       </ul>
                 </article>
-           
+
                 <article>
                     <div class="produto"></div>
                           <img src="imagem/latte.png" alt="Latte">
                             <p>Descrição: Macchiato Cloud</p>
                             <p>Preço: R$ 10,00</p>
+                            <button class="btn-detalhes">Ver detalhes</button>
+                            <ul class="detalhes oculto">
+                                <li>Ingredientes: espresso e uma nuvem de espuma de leite</li>
+                                <li>Tamanho: 120 ml</li>
+                                <li>Características: forte, leve e com toque cremoso</li>
+                            </ul>
                 </article>
-         
+
     </section>
     <section class="salgados" id="Salgados">
           <h2>Salgados</h2>
-        
+
                 <article>
                     <img src="imagem/pastel.png" alt="Pastel">
                     <p>Descrição: Pastel de Carne</p>
                     <p>Preço: R$ 5,00</p>
                 </article>
-          
+
                 <article>
                     <img src="imagem/cross.png" alt="Croissant">
                     <p>Descrição: Croissant</p>
                     <p>Preço: R$ 10,00</p>
                 </article>
-           
+
                 <article>
                     <img src="imagem/torta.png" alt="Torta salgada">
                     <p>Descrição: Torta Salgada</p>
                     <p>Preço: R$ 9,00</p>
                 </article>
-           
+
     </section>
     <section class="sobremesas" id="Sobremesas">
         <h2>Sobremesas</h2>
-           
-       
+
+
                 <article>
                     <div class="produto"></div>
                        <img src="imagem/bolo.png" alt="Bolo">
                         <p>Descrição: Bolo</p>
                         <p>Preço: R$ 9,00</p>
                 </article>
-          
+
                 <article>
                     <div class="produto"></div>
                         <img src="imagem/brigadeiro.png" alt="Brigadeiro">
                         <p>Descrição: Brigadeiro</p>
                         <p>Preço: R$ 3,00</p>
                 </article>
-           
+
                 <article>
                     <div class="produto"></div>
                         <img src="imagem/tortad.png" alt="Torta doce">
                         <p>Descrição: Torta Doce</p>
                         <p>Preço: R$ 9,00</p>
                 </article>
-           
+
     </section>
     <section class="promocao_do_dia" id="Promocao">
         <h2>Promoção do dia:</h2>
 
-        <p>Cappuccino.Py + Croissant - R$ 20,00</p>
-        <p>Torta Salgada + Café Expresso - R$ 18,00</p>
-        <p>Brigadeiro + Café Expresso - R$ 8,00</p>
+        <p id="texto-promocao">Temos uma surpresa para você!</p>
+        <button id="btn-revelar" class="btn-promocao">Revelar promoção</button>
+        <button id="btn-restaurar" class="btn-promocao">Restaurar mensagem</button>
     </section>
     <hr>
     <footer>
@@ -126,6 +154,6 @@
         <h2>Horário de funcionamento</h2>
         <p>Segunda à Sábado, das 6h às 20h</p>
     </footer>
-
+         <script src="js/desespero.js"></script>
 </body>
 </html>
